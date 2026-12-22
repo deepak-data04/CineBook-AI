@@ -1,0 +1,351 @@
+﻿movie_id,title,release_year,language,genre,release_date,status
+M202001,Soorarai Pottru,2020,Tamil,Drama,,Released
+M202002,Master,2021,Tamil,Action,,Released
+M202003,Pattas,2020,Tamil,Action,,Released
+M202004,Dharala Prabhu,2020,Tamil,Comedy Drama,,Released
+M202005,Kannum Kannum Kollaiyadithaal,2020,Tamil,Romance Thriller,,Released
+M202006,Psycho,2020,Tamil,Thriller,,Released
+M202007,Mookuthi Amman,2020,Tamil,Fantasy Comedy,,Released
+M202008,Oh My Kadavule,2020,Tamil,Romance Comedy,,Released
+M202009,Ala Vaikunthapurramuloo,2020,Telugu,Action Comedy,,Released
+M202010,Sarileru Neekevvaru,2020,Telugu,Action Comedy,,Released
+M202011,Bheeshma,2020,Telugu,Romance Comedy,,Released
+M202012,V,2020,Telugu,Action Thriller,,Released
+M202013,Uma Maheswara Ugra Roopasya,2020,Telugu,Drama,,Released
+M202014,Colour Photo,2020,Telugu,Romance Drama,,Released
+M202015,Jaanu,2020,Telugu,Romance,,Released
+M202016,Disco Raja,2020,Telugu,Sci-Fi Action,,Released
+M202017,Ayyappanum Koshiyum,2020,Malayalam,Action Thriller,,Released
+M202018,Anjaam Pathiraa,2020,Malayalam,Crime Thriller,,Released
+M202019,Forensic,2020,Malayalam,Crime Thriller,,Released
+M202020,C U Soon,2020,Malayalam,Thriller,,Released
+M202021,Kilometers and Kilometers,2020,Malayalam,Drama,,Released
+M202022,Sufiyum Sujatayum,2020,Malayalam,Romance Drama,,Released
+M202023,Trance,2020,Malayalam,Psychological Drama,,Released
+M202024,Dia,2020,Kannada,Romance Drama,,Released
+M202025,Love Mocktail,2020,Kannada,Romance,,Released
+M202026,Shivaji Surathkal,2020,Kannada,Mystery,,Released
+M202027,Popcorn Monkey Tiger,2020,Kannada,Crime Drama,,Released
+M202028,French Biriyani,2020,Kannada,Comedy,,Released
+M202029,ACT 1978,2020,Kannada,Thriller,,Released
+M202030,Tanhaji,2020,Hindi,Historical Action,,Released
+M202031,Thappad,2020,Hindi,Drama,,Released
+M202032,Gunjan Saxena: The Kargil Girl,2020,Hindi,Biographical Drama,,Released
+M202033,Ludo,2020,Hindi,Comedy Drama,,Released
+M202034,Chhalaang,2020,Hindi,Comedy Drama,,Released
+M202035,Shakuntala Devi,2020,Hindi,Biographical Drama,,Released
+M202036,Dil Bechara,2020,Hindi,Romance Drama,,Released
+M202037,Lootcase,2020,Hindi,Comedy,,Released
+M202038,Tenet,2020,English,Sci-Fi Thriller,,Released
+M202039,Soul,2020,English,Animation,,Released
+M202040,The Invisible Man,2020,English,Horror Thriller,,Released
+M202041,The Trial of the Chicago 7,2020,English,Legal Drama,,Released
+M202042,Palm Springs,2020,English,Romance Comedy,,Released
+M202043,Birds of Prey,2020,English,Action,,Released
+M202044,Bad Boys for Life,2020,English,Action Comedy,,Released
+M202045,Wonder Woman 1984,2020,English,Superhero,,Released
+M202046,Onward,2020,English,Animation,,Released
+M202047,The Old Guard,2020,English,Action Fantasy,,Released
+M202048,Enola Holmes,2020,English,Mystery,,Released
+M202049,The Gentlemen,2020,English,Crime Comedy,,Released
+M202050,Extraction,2020,English,Action,,Released
+M202101,Jai Bhim,2021,Tamil,Legal Drama,,Released
+M202102,Maanaadu,2021,Tamil,Political Thriller,,Released
+M202103,Sarpatta Parambarai,2021,Tamil,Sports Drama,,Released
+M202104,Doctor,2021,Tamil,Comedy Thriller,,Released
+M202105,Master,2021,Tamil,Action,,Released
+M202106,Teddy,2021,Tamil,Fantasy Thriller,,Released
+M202107,Mandela,2021,Tamil,Political Satire,,Released
+M202108,Sulthan,2021,Tamil,Action Drama,,Released
+M202109,Drishyam 2,2021,Malayalam,Thriller,,Released
+M202110,The Great Indian Kitchen,2021,Malayalam,Drama,,Released
+M202111,Nayattu,2021,Malayalam,Thriller,,Released
+M202112,Minnal Murali,2021,Malayalam,Superhero,,Released
+M202113,Home,2021,Malayalam,Drama,,Released
+M202114,Kurup,2021,Malayalam,Crime Thriller,,Released
+M202115,Joji,2021,Malayalam,Crime Drama,,Released
+M202116,Malik,2021,Malayalam,Crime Drama,,Released
+M202117,Pushpa: The Rise,2021,Telugu,Action,,Released
+M202118,Shyam Singha Roy,2021,Telugu,Drama,,Released
+M202119,Jathi Ratnalu,2021,Telugu,Comedy,,Released
+M202120,Love Story,2021,Telugu,Romance,,Released
+M202121,Republic,2021,Telugu,Political Thriller,,Released
+M202122,Uppena,2021,Telugu,Romance Drama,,Released
+M202123,Akhanda,2021,Telugu,Action,,Released
+M202124,Vakeel Saab,2021,Telugu,Legal Drama,,Released
+M202125,Shershaah,2021,Hindi,War Drama,,Released
+M202126,Sardar Udham,2021,Hindi,Biographical Drama,,Released
+M202127,Sooryavanshi,2021,Hindi,Action,,Released
+M202128,83,2021,Hindi,Sports Drama,,Released
+M202129,Mimi,2021,Hindi,Comedy Drama,,Released
+M202130,Sherni,2021,Hindi,Drama,,Released
+M202131,Bell Bottom,2021,Hindi,Thriller,,Released
+M202132,Haseen Dillruba,2021,Hindi,Mystery Romance,,Released
+M202133,Spider-Man: No Way Home,2021,English,Superhero,,Released
+M202134,Dune,2021,English,Sci-Fi,,Released
+M202135,No Time to Die,2021,English,Action,,Released
+M202136,The Suicide Squad,2021,English,Action,,Released
+M202137,Shang-Chi and the Legend of the Ten Rings,2021,English,Superhero,,Released
+M202138,Free Guy,2021,English,Action Comedy,,Released
+M202139,Encanto,2021,English,Animation,,Released
+M202140,The Mitchells vs. the Machines,2021,English,Animation,,Released
+M202141,A Quiet Place Part II,2021,English,Horror,,Released
+M202142,Cruella,2021,English,Crime Comedy,,Released
+M202143,Nobody,2021,English,Action Thriller,,Released
+M202144,The Green Knight,2021,English,Fantasy,,Released
+M202145,The Power of the Dog,2021,English,Drama,,Released
+M202146,CODA,2021,English,Drama,,Released
+M202147,West Side Story,2021,English,Musical,,Released
+M202148,Black Widow,2021,English,Superhero,,Released
+M202149,Eternals,2021,English,Superhero,,Released
+M202150,F9,2021,English,Action,,Released
+M202201,Vikram,2022,Tamil,Action Thriller,,Released
+M202202,Ponniyin Selvan: I,2022,Tamil,Historical Drama,,Released
+M202203,Thiruchitrambalam,2022,Tamil,Romance Comedy,,Released
+M202204,Love Today,2022,Tamil,Romance Comedy,,Released
+M202205,Don,2022,Tamil,Comedy Drama,,Released
+M202206,Beast,2022,Tamil,Action Comedy,,Released
+M202207,Valimai,2022,Tamil,Action,,Released
+M202208,Mahaan,2022,Tamil,Crime Drama,,Released
+M202209,Gargi,2022,Tamil,Legal Drama,,Released
+M202210,RRR,2022,Telugu,Action Drama,,Released
+M202211,Sita Ramam,2022,Telugu,Romance Drama,,Released
+M202212,Karthikeya 2,2022,Telugu,Mystery Adventure,,Released
+M202213,DJ Tillu,2022,Telugu,Comedy,,Released
+M202214,Major,2022,Telugu,Biographical Action,,Released
+M202215,Bheemla Nayak,2022,Telugu,Action,,Released
+M202216,Dhamaka,2022,Telugu,Action Comedy,,Released
+M202217,HIT: The Second Case,2022,Telugu,Crime Thriller,,Released
+M202218,Kantara,2022,Kannada,Action Thriller,,Released
+M202219,K.G.F: Chapter 2,2022,Kannada,Action,,Released
+M202220,777 Charlie,2022,Kannada,Adventure Drama,,Released
+M202221,Vikrant Rona,2022,Kannada,Action Adventure,,Released
+M202222,James,2022,Kannada,Action,,Released
+M202223,Love Mocktail 2,2022,Kannada,Romance,,Released
+M202224,Gaalipata 2,2022,Kannada,Romance Comedy,,Released
+M202225,Hridayam,2022,Malayalam,Romance Drama,,Released
+M202226,Bheeshma Parvam,2022,Malayalam,Action Drama,,Released
+M202227,Jana Gana Mana,2022,Malayalam,Legal Thriller,,Released
+M202228,Thallumaala,2022,Malayalam,Action Comedy,,Released
+M202229,Nna Thaan Case Kodu,2022,Malayalam,Comedy Drama,,Released
+M202230,Mukundan Unni Associates,2022,Malayalam,Black Comedy,,Released
+M202231,Rorschach,2022,Malayalam,Psychological Thriller,,Released
+M202232,Gangubai Kathiawadi,2022,Hindi,Biographical Drama,,Released
+M202233,Brahmastra: Part One – Shiva,2022,Hindi,Fantasy Adventure,,Released
+M202234,Drishyam 2,2022,Hindi,Crime Thriller,,Released
+M202235,Bhool Bhulaiyaa 2,2022,Hindi,Horror Comedy,,Released
+M202236,The Kashmir Files,2022,Hindi,Drama,,Released
+M202237,"Monica, O My Darling",2022,Hindi,Crime Comedy,,Released
+M202238,Vikram Vedha,2022,Hindi,Action Thriller,,Released
+M202239,Avatar: The Way of Water,2022,English,Sci-Fi Adventure,,Released
+M202240,Top Gun: Maverick,2022,English,Action Drama,,Released
+M202241,The Batman,2022,English,Superhero,,Released
+M202242,Black Panther: Wakanda Forever,2022,English,Superhero,,Released
+M202243,Everything Everywhere All at Once,2022,English,Sci-Fi Comedy,,Released
+M202244,The Banshees of Inisherin,2022,English,Comedy Drama,,Released
+M202245,Puss in Boots: The Last Wish,2022,English,Animation,,Released
+M202246,Bullet Train,2022,English,Action Comedy,,Released
+M202247,The Menu,2022,English,Thriller,,Released
+M202248,Elvis,2022,English,Biographical Drama,,Released
+M202249,The Whale,2022,English,Drama,,Released
+M202250,Nope,2022,English,Sci-Fi Horror,,Released
+M202301,Jailer,2023,Tamil,Action Comedy,,Released
+M202302,Leo,2023,Tamil,Action Thriller,,Released
+M202303,Maamannan,2023,Tamil,Political Drama,,Released
+M202304,Viduthalai Part 1,2023,Tamil,Crime Drama,,Released
+M202305,Por Thozhil,2023,Tamil,Crime Thriller,,Released
+M202306,Mark Antony,2023,Tamil,Sci-Fi Action,,Released
+M202307,Good Night,2023,Tamil,Romance Comedy,,Released
+M202308,Chithha,2023,Tamil,Drama,,Released
+M202309,Vaathi,2023,Tamil,Action Drama,,Released
+M202310,Dasara,2023,Telugu,Action Drama,,Released
+M202311,Hi Nanna,2023,Telugu,Romance Drama,,Released
+M202312,Balagam,2023,Telugu,Family Drama,,Released
+M202313,Baby,2023,Telugu,Romance Drama,,Released
+M202314,Salaar: Part 1 – Ceasefire,2023,Telugu,Action,,Released
+M202315,Waltair Veerayya,2023,Telugu,Action Comedy,,Released
+M202316,Bhagavanth Kesari,2023,Telugu,Action Drama,,Released
+M202317,Miss Shetty Mr Polishetty,2023,Telugu,Romance Comedy,,Released
+M202318,Sapta Sagaradaache Ello – Side A,2023,Kannada,Romance Drama,,Released
+M202319,Ghost,2023,Kannada,Action Thriller,,Released
+M202320,Kaatera,2023,Kannada,Action Drama,,Released
+M202321,Tagaru Palya,2023,Kannada,Drama,,Released
+M202322,Daredevil Musthafa,2023,Kannada,Comedy Drama,,Released
+M202323,2018,2023,Malayalam,Disaster Drama,,Released
+M202324,Romancham,2023,Malayalam,Horror Comedy,,Released
+M202325,Kannur Squad,2023,Malayalam,Crime Thriller,,Released
+M202326,RDX,2023,Malayalam,Action,,Released
+M202327,Neru,2023,Malayalam,Legal Drama,,Released
+M202328,Bramayugam,2023,Malayalam,Horror,,Released
+M202329,Falimy,2023,Malayalam,Comedy Drama,,Released
+M202330,Jawan,2023,Hindi,Action Thriller,,Released
+M202331,Pathaan,2023,Hindi,Action,,Released
+M202332,Animal,2023,Hindi,Action Drama,,Released
+M202333,12th Fail,2023,Hindi,Biographical Drama,,Released
+M202334,OMG 2,2023,Hindi,Comedy Drama,,Released
+M202335,Rocky Aur Rani Kii Prem Kahaani,2023,Hindi,Romance Comedy,,Released
+M202336,Sam Bahadur,2023,Hindi,Biographical Drama,,Released
+M202337,Zara Hatke Zara Bachke,2023,Hindi,Romance Comedy,,Released
+M202338,Oppenheimer,2023,English,Biographical Drama,,Released
+M202339,Barbie,2023,English,Comedy Fantasy,,Released
+M202340,Spider-Man: Across the Spider-Verse,2023,English,Animation,,Released
+M202341,Guardians of the Galaxy Vol. 3,2023,English,Superhero,,Released
+M202342,John Wick: Chapter 4,2023,English,Action,,Released
+M202343,Mission: Impossible – Dead Reckoning Part One,2023,English,Action,,Released
+M202344,The Holdovers,2023,English,Comedy Drama,,Released
+M202345,Poor Things,2023,English,Fantasy Drama,,Released
+M202346,Killers of the Flower Moon,2023,English,Crime Drama,,Released
+M202347,The Super Mario Bros. Movie,2023,English,Animation,,Released
+M202348,Wonka,2023,English,Fantasy,,Released
+M202349,The Creator,2023,English,Sci-Fi,,Released
+M202350,The Boy and the Heron,2023,English,Animation,,Released
+M202401,Maharaja,2024,Tamil,Thriller,,Released
+M202402,Amaran,2024,Tamil,Action Drama,,Released
+M202403,The Greatest of All Time,2024,Tamil,Sci-Fi Action,,Released
+M202404,Meiyazhagan,2024,Tamil,Drama,,Released
+M202405,Lubber Pandhu,2024,Tamil,Sports Drama,,Released
+M202406,Garudan,2024,Tamil,Action Thriller,,Released
+M202407,Raayan,2024,Tamil,Action,,Released
+M202408,Aranmanai 4,2024,Tamil,Horror Comedy,,Released
+M202409,Kadaisi Ulaga Por,2024,Tamil,Sci-Fi Action,,Released
+M202410,Kalki 2898 AD,2024,Telugu,Sci-Fi Action,,Released
+M202411,Hanu-Man,2024,Telugu,Superhero,,Released
+M202412,Devara: Part 1,2024,Telugu,Action,,Released
+M202413,Lucky Baskhar,2024,Telugu,Crime Drama,,Released
+M202414,Saripodhaa Sanivaaram,2024,Telugu,Action Thriller,,Released
+M202415,Tillu Square,2024,Telugu,Comedy,,Released
+M202416,Guntur Kaaram,2024,Telugu,Action Drama,,Released
+M202417,Gaami,2024,Telugu,Adventure,,Released
+M202418,Manjummel Boys,2024,Malayalam,Survival Thriller,,Released
+M202419,Aavesham,2024,Malayalam,Action Comedy,,Released
+M202420,Premalu,2024,Malayalam,Romance Comedy,,Released
+M202421,Aadujeevitham,2024,Malayalam,Survival Drama,,Released
+M202422,Bramayugam,2024,Malayalam,Horror,,Released
+M202423,Kishkindha Kaandam,2024,Malayalam,Mystery Thriller,,Released
+M202424,Ullozhukku,2024,Malayalam,Drama,,Released
+M202425,Kishkindha Kaandam,2024,Malayalam,Mystery Thriller,,Released
+M202426,Bheeshma Parvam,2024,Malayalam,Action Drama,,Released
+M202427,UI,2024,Kannada,Sci-Fi,,Released
+M202428,Bhairathi Ranagal,2024,Kannada,Action,,Released
+M202429,Martin,2024,Kannada,Action,,Released
+M202430,Blink,2024,Kannada,Sci-Fi Thriller,,Released
+M202431,Shakhahaari,2024,Kannada,Crime Thriller,,Released
+M202432,Stree 2,2024,Hindi,Horror Comedy,,Released
+M202433,Laapataa Ladies,2024,Hindi,Comedy Drama,,Released
+M202434,Crew,2024,Hindi,Comedy,,Released
+M202435,Munjya,2024,Hindi,Horror Comedy,,Released
+M202436,Singham Again,2024,Hindi,Action,,Released
+M202437,Bhool Bhulaiyaa 3,2024,Hindi,Horror Comedy,,Released
+M202438,Fighter,2024,Hindi,Action,,Released
+M202439,12th Fail,2024,Hindi,Drama,,Released
+M202440,Dune: Part Two,2024,English,Sci-Fi,,Released
+M202441,Inside Out 2,2024,English,Animation,,Released
+M202442,Deadpool & Wolverine,2024,English,Superhero,,Released
+M202443,Wicked,2024,English,Fantasy Musical,,Released
+M202444,The Wild Robot,2024,English,Animation,,Released
+M202445,Gladiator II,2024,English,Action,,Released
+M202446,Furiosa: A Mad Max Saga,2024,English,Action,,Released
+M202447,Kingdom of the Planet of the Apes,2024,English,Sci-Fi,,Released
+M202448,A Quiet Place: Day One,2024,English,Horror,,Released
+M202449,The Substance,2024,English,Horror,,Released
+M202450,Anora,2024,English,Drama,,Released
+M202501,Good Bad Ugly,2025,Tamil,Action Comedy,,Released
+M202502,Dragon,2025,Tamil,Comedy Drama,,Released
+M202503,Thudarum,2025,Malayalam,Drama Thriller,,Released
+M202504,Coolie,2025,Tamil,Action,,Released
+M202505,Vidaamuyarchi,2025,Tamil,Action Thriller,,Released
+M202506,Tourist Family,2025,Tamil,Comedy Drama,,Released
+M202507,Retro,2025,Tamil,Action Romance,,Released
+M202508,Madras Matinee,2025,Tamil,Drama,,Released
+M202509,Bison Kaalamaadan,2025,Tamil,Sports Drama,,Released
+M202510,Court: State vs. A Nobody,2025,Telugu,Legal Drama,,Released
+M202511,HIT: The Third Case,2025,Telugu,Crime Thriller,,Released
+M202512,Kingdom,2025,Telugu,Action,,Released
+M202513,Thandel,2025,Telugu,Romance Drama,,Released
+M202514,Kuberaa,2025,Telugu,Crime Drama,,Released
+M202515,Mirai,2025,Telugu,Fantasy Action,,Released
+M202516,They Call Him OG,2025,Telugu,Action,,Released
+M202517,Sankranthiki Vasthunam,2025,Telugu,Comedy,,Released
+M202518,Empuraan,2025,Malayalam,Action Thriller,,Released
+M202519,Rekhachithram,2025,Malayalam,Mystery Thriller,,Released
+M202520,Lokah Chapter 1: Chandra,2025,Malayalam,Superhero,,Released
+M202521,Alappuzha Gymkhana,2025,Malayalam,Sports Comedy,,Released
+M202522,Dies Irae,2025,Malayalam,Horror,,Released
+M202523,Narivetta,2025,Malayalam,Drama,,Released
+M202524,Ronth,2025,Malayalam,Crime Thriller,,Released
+M202525,Kantara: Chapter 1,2025,Kannada,Action Drama,,Released
+M202526,Su From So,2025,Kannada,Comedy Horror,,Released
+M202527,45,2025,Kannada,Action,,Released
+M202528,Max,2025,Kannada,Action Thriller,,Released
+M202529,Toxic,2025,Kannada,Action,,Released
+M202530,Chhaava,2025,Hindi,Historical Drama,,Released
+M202531,Saiyaara,2025,Hindi,Romance Drama,,Released
+M202532,Sitaare Zameen Par,2025,Hindi,Comedy Drama,,Released
+M202533,Raid 2,2025,Hindi,Crime Thriller,,Released
+M202534,War 2,2025,Hindi,Action,,Released
+M202535,Housefull 5,2025,Hindi,Comedy,,Released
+M202536,Dhurandhar,2025,Hindi,Action Thriller,,Released
+M202537,Sky Force,2025,Hindi,Action Drama,,Released
+M202538,Avatar: Fire and Ash,2025,English,Sci-Fi Adventure,,Released
+M202539,Superman,2025,English,Superhero,,Released
+M202540,The Fantastic Four: First Steps,2025,English,Superhero,,Released
+M202541,Mission: Impossible – The Final Reckoning,2025,English,Action,,Released
+M202542,Jurassic World Rebirth,2025,English,Sci-Fi Adventure,,Released
+M202543,F1,2025,English,Sports Drama,,Released
+M202544,Zootopia 2,2025,English,Animation,,Released
+M202545,Wicked: For Good,2025,English,Fantasy Musical,,Released
+M202546,How to Train Your Dragon,2025,English,Fantasy Adventure,,Released
+M202547,Predator: Badlands,2025,English,Sci-Fi Action,,Released
+M202548,The Conjuring: Last Rites,2025,English,Horror,,Released
+M202549,28 Years Later,2025,English,Horror,,Released
+M202550,Mickey 17,2025,English,Sci-Fi,,Released
+M202601,Avengers: Doomsday,2026,English,Superhero,,Verify release status
+M202602,Dune: Part Three,2026,English,Sci-Fi,,Verify release status
+M202603,King,2026,Hindi,Action Thriller,,Verify release status
+M202604,Jumanji: Open World,2026,English,Adventure,,Verify release status
+M202605,The Odyssey,2026,English,Epic Adventure,,Verify release status
+M202606,Toy Story 5,2026,English,Animation,,Verify release status
+M202607,The Super Mario Galaxy Movie,2026,English,Animation,,Verify release status
+M202608,Spider-Man: Brand New Day,2026,English,Superhero,,Verify release status
+M202609,The Mandalorian and Grogu,2026,English,Sci-Fi,,Verify release status
+M202610,Project Hail Mary,2026,English,Sci-Fi,,Verify release status
+M202611,Scream 7,2026,English,Horror,,Verify release status
+M202612,Ready or Not 2,2026,English,Horror Comedy,,Verify release status
+M202613,Hoppers,2026,English,Animation,,Verify release status
+M202614,Minions 3,2026,English,Animation,,Verify release status
+M202615,Street Fighter,2026,English,Action,,Verify release status
+M202616,Masters of the Universe,2026,English,Fantasy,,Verify release status
+M202617,The Hunger Games: Sunrise on the Reaping,2026,English,Sci-Fi,,Verify release status
+M202618,Clayface,2026,English,Superhero,,Verify release status
+M202619,Supergirl,2026,English,Superhero,,Verify release status
+M202620,Disclosure Day,2026,English,Sci-Fi,,Verify release status
+M202621,Jana Nayagan,2026,Tamil,Action Drama,,Verify release status
+M202622,Vaa Vaathiyaar,2026,Tamil,Action Comedy,,Verify release status
+M202623,Sardar 2,2026,Tamil,Action,,Verify release status
+M202624,Kara,2026,Tamil,Action Drama,,Verify release status
+M202625,Love Insurance Kompany,2026,Tamil,Romance Sci-Fi,,Verify release status
+M202626,Mookuthi Amman 2,2026,Tamil,Fantasy Comedy,,Verify release status
+M202627,Dhurandhar 2,2026,Hindi,Action Thriller,,Verify release status
+M202628,Bhooth Bangla,2026,Hindi,Horror Comedy,,Verify release status
+M202629,Alpha,2026,Hindi,Action,,Verify release status
+M202630,Ramayana: Part 1,2026,Hindi,Epic Drama,,Verify release status
+M202631,Peddi,2026,Telugu,Sports Action,,Verify release status
+M202632,The Raja Saab,2026,Telugu,Horror Comedy,,Verify release status
+M202633,Fauzi,2026,Telugu,Action Drama,,Verify release status
+M202634,Vishwambhara,2026,Telugu,Fantasy,,Verify release status
+M202635,Toxic,2026,Kannada,Action,,Verify release status
+M202636,KD: The Devil,2026,Kannada,Action,,Verify release status
+M202637,Drishyam 3,2026,Malayalam,Thriller,,Verify release status
+M202638,Patriot,2026,Malayalam,Action Thriller,,Verify release status
+M202639,Aadu 3,2026,Malayalam,Comedy,,Verify release status
+M202640,Kathanar,2026,Malayalam,Fantasy,,Verify release status
+M202641,The Batman Part II,2026,English,Superhero,,Verify release status
+M202642,Jumanji 4,2026,English,Adventure,,Verify release status
+M202643,Ice Age 6,2026,English,Animation,,Verify release status
+M202644,The Angry Birds Movie 3,2026,English,Animation,,Verify release status
+M202645,Untitled Star Wars film,2026,English,Sci-Fi,,Verify release status
+M202646,Untitled Zelda film,2026,English,Fantasy,,Verify release status
+M202647,Remain,2026,English,Drama,,Verify release status
+M202648,Werwulf,2026,English,Horror,,Verify release status
+M202649,Practical Magic 2,2026,English,Fantasy,,Verify release status
+M202650,Narnia,2026,English,Fantasy,,Verify release status
